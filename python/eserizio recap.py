@@ -23,8 +23,8 @@ print(f"il mio indice corporeo è {indice_corporeo}")
 print(f"\nprofilo completo")
 print(data)
 print(f"sono nato/a nel {anno_utente}")
-print(f"il mio indice corporeo è {indice_corporeo: .2f}") #la dicitura ".2f" indica al programma che 
-#deve prendere solo le prime due cifre dopo il punto
+print(f"il mio indice corporeo è {indice_corporeo: .2f}") #la dicitura ".2f" indica al
+# proramma che deve prendere solo le prime due cifre dopo il punto
 
       
       
