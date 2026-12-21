@@ -54,9 +54,47 @@ parola_segreta1 = "gatto"
 parola_segreta2 = "cane"
 if domanda1 == parola_segreta1 or domanda2 == parola_segreta2:
 #abbiamo usato "or" perchè ci basta anche solo una condizione  giusta 
-    print(f"accesso  consentito")
+    print("accesso  consentito")
 else:
-    print(f"accesso negato")
+    print("accesso negato")
+
+
+#controlliamo il valore più grande tra i dati
+a,b,c = 10,15,23
+if (a > b) and (a > c):
+    print("a numero maggiore")
+    if a == b:
+        print("a e b sono i numeri maggiori")
+        if a == c:
+            print("a e c sono i numeri maggiori")
+elif (b > a) and (b > c):
+    print("b numero maggiore")
+    if b == a:
+        print("b e a sono i numeri maggiori")
+        if b == c:
+            print("a e c sono i numeri maggiori")
+elif (c > a) and (c > b):
+    print("c numero maggiore")
+    if c == a:
+        print("c e b sono i numeri maggiori")
+        if c == b:
+            print("c e b sono i numeri maggiori")
+
+
+#simulatore di un semaforo con valore boolearo 
+verde = False
+giallo = True
+rosso = False
+if rosso and not giallo and not verde:
+    print("il semaforo è rosso")
+elif giallo and not rosso and not verde:
+    print("il semaforo è giallo")
+elif verde and not giallo and not rosso:
+    print("il semaforo è verde")
+else:
+    print("il semaforo è rotto")
+
+
 
 
     
