@@ -29,6 +29,7 @@ if resto == 0:
 else:
     print(f"{numero} è un numero dispari")
 
+
 #simulazione di un login 
 username = str(input("inserisci username:"))
 password = str(input("inserisci password:"))
@@ -43,6 +44,19 @@ else:
     if password != password_corretta:
         print(f"password errata")
 #abbiamo messo doppio if perche per il secondo punto abbiamo separato le condizioni
+
+
+
+#controllare se la parola imserita è giusta o sbagliata in base agli input
+domanda1 = str(input("prima parola segreta?:"))
+domanda2 = str(input("seconda parola segreta?:"))
+parola_segreta1 = "gatto"
+parola_segreta2 = "cane"
+if domanda1 == parola_segreta1 or domanda2 == parola_segreta2:
+#abbiamo usato "or" perchè ci basta anche solo una condizione  giusta 
+    print(f"accesso  consentito")
+else:
+    print(f"accesso negato")
 
 
     
