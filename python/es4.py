@@ -1,3 +1,5 @@
+#TYPE
+
 numero_decimale = 4.2
 numero_intero = int(numero_decimale)
 

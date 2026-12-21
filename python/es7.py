@@ -1,4 +1,4 @@
-#il VALORE. BOOLEANO è un etichetta che denomina solo due valori: VERO o FALSO
+#il VALORE BOOLEANO è un etichetta che denomina solo due valori: VERO o FALSO
 #il programma stampa una determinata risposta in base all'etichetta presente 
 
 maggiorenne = True

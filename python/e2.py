@@ -1,3 +1,4 @@
+#ASSEGNAZIONE DI INPUT E INCOGNITE 
 nome = "mario"
 print(nome)
 

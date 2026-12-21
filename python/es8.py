@@ -1,0 +1,48 @@
+# CICLO IF
+
+#controlliamo se un numero é positivo, negativo o ugule a zero 
+numero = -10
+
+if numero > 0: #si inizia con lo scrivere IF seguito da ciò che vogliamo chiedere + ":"
+    print(f"{numero} è un numero positivo")
+elif numero == 0: #elis lo usiamo SOLO se abbiamopiu di due condizioni
+    print(f"{numero} è uguale a zero")
+else: 
+#else è quello che di prassi si usa con if e non ha bisogno di condizioni, 
+#perchè racchiude tutto quello che non rispecchia le codizioni precedenti
+    print(f"{numero} è un numero negativo")
+
+
+#chiedere l'età all'utente e dire se è maggiorenne o minorenne 
+età = int(input("quanti anni hai?:"))
+if età >= 18:
+    print(f"sei mggiorenne")
+else:
+    print(f"sei minorenne")
+
+
+#determinare se un numero è pari o dispari
+numero = 49
+resto = numero % 2
+if resto == 0:
+    print(f"{numero} è un numero pari")
+else:
+    print(f"{numero} è un numero dispari")
+
+#simulazione di un login 
+username = str(input("inserisci username:"))
+password = str(input("inserisci password:"))
+username_corretto = "politecnico"
+password_corretta = "gestionale"
+#abbiamo messo le virgolette perchè abbiamo indicato che le variabili sono stringhe
+if (username == username_corretto) and (password == password_corretta):
+    print(f"usename e passwword corrette")
+else:
+    if username != username_corretto: # "!=" significa "diverso"
+        print(f"username errato")
+    if password != password_corretta:
+        print(f"password errata")
+#abbiamo messo doppio if perche per il secondo punto abbiamo separato le condizioni
+
+
+    

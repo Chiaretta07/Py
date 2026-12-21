@@ -1,4 +1,6 @@
-#f-stringn con frasi
+#F-STRING
+
+#f-string con frasi 
 frase = input("cosa ti piace bere?:")
 frase2= ("costa 12 euro")
 frase3= ("pago con carta,grazie")
